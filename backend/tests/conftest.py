@@ -7,7 +7,7 @@ import pytest
 
 # Configure an isolated, offline environment BEFORE the app (and its cached settings) is imported.
 _TMP = Path(tempfile.mkdtemp(prefix="afa-test-"))
-os.environ.update(\
+os.environ.update({
     "ENVIRONMENT": "test",
     "DATA_DIR": str(_TMP),
     "DATABASE_URL": f"sqlite:///{(_TMP / 'test.db').as_posix()}",
