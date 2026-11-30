@@ -5,7 +5,7 @@ Used by tests, the extraction evaluation harness, and for local demos:
 """
 
 from __future__ import annotations
-
+import sys
 import json
 from pathlib import Path
 
@@ -253,7 +253,7 @@ def main() -> None:
         "acme_annual_report.docx": truth(ACME),
         "globex_annual_report.html": truth(GLOBEX),
     }, indent=2))
-    print(f"wrote samples to {OUT_DIR}")
+    print(f"wrote samples to {OUT_DIR}", file=sys.stderr)
 
 
 if __name__ == "__main__":
