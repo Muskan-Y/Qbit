@@ -29,6 +29,7 @@ ENV/
 dist/
 build/
 *.egg-info/
+eval.json
 
 coverage/
 .pytest_cache/
