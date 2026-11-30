@@ -35,3 +35,8 @@ coverage/
 
 .DS_Store
 Thumbs.db
+
+# Backend runtime data (sqlite, chroma, uploads)
+backend/data/
+backend/samples/out/
+*.log
