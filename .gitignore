@@ -1,0 +1,37 @@
+# .env
+# .venv/
+# __pycache__/
+# *.pyc
+# .pytest_cache/
+# backend/data/
+# backend/samples/out/
+# node_modules/
+# .next/
+# frontend/out/
+# *.log
+# .DS_Store
+
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+env/
+ENV/
+
+.vscode/
+.idea/
+
+.env
+.env.*
+
+dist/
+build/
+*.egg-info/
+
+coverage/
+.pytest_cache/
+
+.DS_Store
+Thumbs.db

@@ -1,0 +1,7 @@
+[
+  {"query": "What litigation is the company involved in?", "expected_keywords": ["patent"]},
+  {"query": "How concentrated is the customer base?", "expected_keywords": ["31%"]},
+  {"query": "What regulatory risks are disclosed?", "expected_keywords": ["privacy"]},
+  {"query": "How did revenue grow over the last three years?", "expected_keywords": ["CAGR"]},
+  {"query": "What is the revenue outlook for next year?", "expected_keywords": ["double digits"]}
+]

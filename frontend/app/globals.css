@@ -1,0 +1,174 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  color-scheme: light;
+  --bg: #f7f7f5;
+  --surface: #ffffff;
+  --surface-2: #f1f0ed;
+  --border: #e3e2de;
+  --fg: #0b0b0b;
+  --fg-2: #52514e;
+  --muted: #76756f;
+  --primary: #2a78d6;
+  --primary-fg: #ffffff;
+  --primary-soft: #e6effb;
+  --good: #0f7b4b;
+  --good-soft: #e3f4ec;
+  --warn: #9a5c00;
+  --warn-soft: #fbf0dc;
+  --bad: #c42b2b;
+  --bad-soft: #fbe6e6;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root:not(.light) {
+    color-scheme: dark;
+    --bg: #121211;
+    --surface: #1a1a19;
+    --surface-2: #242423;
+    --border: #2f2f2d;
+    --fg: #f0efec;
+    --fg-2: #c3c2b7;
+    --muted: #96958d;
+    --primary: #3987e5;
+    --primary-fg: #ffffff;
+    --primary-soft: #1b2b40;
+    --good: #3fbf85;
+    --good-soft: #15291f;
+    --warn: #e0a43a;
+    --warn-soft: #2e2413;
+    --bad: #ef6b6b;
+    --bad-soft: #351a1a;
+  }
+}
+
+:root.dark {
+  color-scheme: dark;
+  --bg: #121211;
+  --surface: #1a1a19;
+  --surface-2: #242423;
+  --border: #2f2f2d;
+  --fg: #f0efec;
+  --fg-2: #c3c2b7;
+  --muted: #96958d;
+  --primary: #3987e5;
+  --primary-fg: #ffffff;
+  --primary-soft: #1b2b40;
+  --good: #3fbf85;
+  --good-soft: #15291f;
+  --warn: #e0a43a;
+  --warn-soft: #2e2413;
+  --bad: #ef6b6b;
+  --bad-soft: #351a1a;
+}
+
+html,
+body {
+  background: var(--bg);
+  color: var(--fg);
+}
+
+body {
+  -webkit-font-smoothing: antialiased;
+}
+
+.tnum,
+table {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Markdown rendering for reports, chat answers and narratives */
+.markdown {
+  font-size: 0.925rem;
+  line-height: 1.65;
+  color: var(--fg);
+  overflow-wrap: anywhere;
+}
+.markdown > :first-child {
+  margin-top: 0;
+}
+.markdown h1 {
+  font-size: 1.35rem;
+  font-weight: 600;
+  margin: 1.25rem 0 0.5rem;
+}
+.markdown h2 {
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin: 1.25rem 0 0.5rem;
+  padding-bottom: 0.25rem;
+  border-bottom: 1px solid var(--border);
+}
+.markdown h3 {
+  font-size: 1rem;
+  font-weight: 600;
+  margin: 1rem 0 0.4rem;
+}
+.markdown p {
+  margin: 0.5rem 0;
+}
+.markdown ul,
+.markdown ol {
+  margin: 0.5rem 0;
+  padding-left: 1.4rem;
+}
+.markdown ul {
+  list-style: disc;
+}
+.markdown ol {
+  list-style: decimal;
+}
+.markdown li {
+  margin: 0.2rem 0;
+}
+.markdown strong {
+  font-weight: 600;
+}
+.markdown em {
+  color: var(--fg-2);
+}
+.markdown a {
+  color: var(--primary);
+  text-decoration: underline;
+}
+.markdown blockquote {
+  border-left: 3px solid var(--border);
+  padding-left: 0.75rem;
+  color: var(--fg-2);
+  margin: 0.5rem 0;
+}
+.markdown code {
+  font-size: 0.85em;
+  background: var(--surface-2);
+  padding: 0.1rem 0.3rem;
+  border-radius: 4px;
+}
+.markdown pre {
+  background: var(--surface-2);
+  padding: 0.75rem;
+  border-radius: 8px;
+  overflow-x: auto;
+}
+.markdown table {
+  width: 100%;
+  border-collapse: collapse;
+  font-size: 0.85rem;
+}
+.markdown th,
+.markdown td {
+  border-bottom: 1px solid var(--border);
+  padding: 0.4rem 0.6rem;
+  text-align: left;
+  white-space: nowrap;
+}
+.markdown th {
+  color: var(--fg-2);
+  font-weight: 600;
+  background: var(--surface-2);
+}
+.markdown hr {
+  border-color: var(--border);
+  margin: 1rem 0;
+}
